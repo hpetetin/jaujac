@@ -1,2 +1,3 @@
 (library
- (name jaujac))
+ (name jaujac)
+ (libraries tui))
