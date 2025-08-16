@@ -1,17 +1,34 @@
 
+type item =
+  | Main
+  | AnimationsList
+  | Credits
+  | Quit
+  | Animation of string (* of Animation.t *)
+  | Empty
+
 type t = {
-  items : string list;
+  items : (string * item) list;
   cursor : int
 }
 
 let main : t = {
-    items = [
-      "Animations";
-      "Credits";
-      "Quit"
-    ];
-    cursor = 0
-  }
+  items = [
+    "Animations", AnimationsList;
+    "Credits", Credits;
+    "Quit", Quit
+  ];
+  cursor = 0
+}
+
+let animations_list : t = {
+  items = [
+    "Poulet", Animation Animations.poulet;
+    "Square Head", Animation Animations.square_head;
+    "Back", Main
+  ];
+  cursor = 0
+}
 
 let cursor_up (menu : t) : t =
   let c = menu.cursor - 1 in

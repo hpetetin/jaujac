@@ -1,12 +1,12 @@
 module Menu = Menu
 
 type screen =
-  | MainMenu
-  | Animation (* of Animation.t *)
+  | TermMenu
+  | TermAnimation of string (* of Animation.t *)
 
 type t = {
   width : int;
   height : int;
   screen : screen;
-  menu : Menu.t (* Menu.t *)
+  menu : Menu.t
 }
