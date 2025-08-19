@@ -1,5 +1,5 @@
-
-let poulet = {|
+let poulet =
+  {|
    cot cot
         \ m
          <¨\___ 
@@ -7,7 +7,8 @@ let poulet = {|
            || o
 |}
 
-let square_head = {|
+let square_head =
+  {|
 bjr
           \   _______
               |• | •|
